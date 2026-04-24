@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for Material Stock'
+define service ZSD_MAT_STOCKS {
+  expose ZI_MAT_STOCK;
+}
