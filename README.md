@@ -39,7 +39,7 @@ Stores material stock data including:
 2. CDS View
 `ZI_MATERIALSTOCKS` exposes the table data for OData consumption.
 
-### **3. ABAP Class**
+3. ABAP Class
 Handles data retrieval and processing.
 
 4. Service Definition
